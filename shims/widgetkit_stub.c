@@ -1,0 +1,17 @@
+__asm__(
+    ".globl _$s9WidgetKit0A6CenterC15reloadTimelines6ofKindySS_tFTj\n"
+    "_$s9WidgetKit0A6CenterC15reloadTimelines6ofKindySS_tFTj:\n"
+    "  ret\n"
+    ".globl _$s9WidgetKit0A6CenterC18reloadAllTimelinesyyFTj\n"
+    "_$s9WidgetKit0A6CenterC18reloadAllTimelinesyyFTj:\n"
+    "  ret\n"
+    ".globl _$s9WidgetKit0A6CenterC6sharedACvgZ\n"
+    "_$s9WidgetKit0A6CenterC6sharedACvgZ:\n"
+    "  mov x0, #0\n"
+    "  ret\n"
+    ".globl _$s9WidgetKit0A6CenterCMa\n"
+    "_$s9WidgetKit0A6CenterCMa:\n"
+    "  mov x0, #0\n"
+    "  mov x1, #0\n"
+    "  ret\n"
+);

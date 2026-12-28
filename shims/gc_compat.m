@@ -1,0 +1,125 @@
+#import <Foundation/Foundation.h>
+
+NSString *const GCKeyboardDidConnectNotification = @"GCKeyboardDidConnectNotification";
+NSString *const GCKeyboardDidDisconnectNotification = @"GCKeyboardDidDisconnectNotification";
+NSString *const GCMouseDidConnectNotification = @"GCMouseDidConnectNotification";
+NSString *const GCMouseDidDisconnectNotification = @"GCMouseDidDisconnectNotification";
+
+#define DEF_KEY(name) const NSInteger name = 0;
+DEF_KEY(GCKeyCodeBackslash)
+DEF_KEY(GCKeyCodeCapsLock)
+DEF_KEY(GCKeyCodeCloseBracket)
+DEF_KEY(GCKeyCodeComma)
+DEF_KEY(GCKeyCodeDeleteForward)
+DEF_KEY(GCKeyCodeDeleteOrBackspace)
+DEF_KEY(GCKeyCodeDownArrow)
+DEF_KEY(GCKeyCodeEight)
+DEF_KEY(GCKeyCodeEnd)
+DEF_KEY(GCKeyCodeEqualSign)
+DEF_KEY(GCKeyCodeEscape)
+DEF_KEY(GCKeyCodeF1)
+DEF_KEY(GCKeyCodeF2)
+DEF_KEY(GCKeyCodeF3)
+DEF_KEY(GCKeyCodeF4)
+DEF_KEY(GCKeyCodeF5)
+DEF_KEY(GCKeyCodeF6)
+DEF_KEY(GCKeyCodeF7)
+DEF_KEY(GCKeyCodeF8)
+DEF_KEY(GCKeyCodeF9)
+DEF_KEY(GCKeyCodeF10)
+DEF_KEY(GCKeyCodeF11)
+DEF_KEY(GCKeyCodeF12)
+DEF_KEY(GCKeyCodeFive)
+DEF_KEY(GCKeyCodeFour)
+DEF_KEY(GCKeyCodeGraveAccentAndTilde)
+DEF_KEY(GCKeyCodeHome)
+DEF_KEY(GCKeyCodeHyphen)
+DEF_KEY(GCKeyCodeInsert)
+DEF_KEY(GCKeyCodeKeyA)
+DEF_KEY(GCKeyCodeKeyB)
+DEF_KEY(GCKeyCodeKeyC)
+DEF_KEY(GCKeyCodeKeyD)
+DEF_KEY(GCKeyCodeKeyE)
+DEF_KEY(GCKeyCodeKeyF)
+DEF_KEY(GCKeyCodeKeyG)
+DEF_KEY(GCKeyCodeKeyH)
+DEF_KEY(GCKeyCodeKeyI)
+DEF_KEY(GCKeyCodeKeyJ)
+DEF_KEY(GCKeyCodeKeyK)
+DEF_KEY(GCKeyCodeKeyL)
+DEF_KEY(GCKeyCodeKeyM)
+DEF_KEY(GCKeyCodeKeyN)
+DEF_KEY(GCKeyCodeKeyO)
+DEF_KEY(GCKeyCodeKeyP)
+DEF_KEY(GCKeyCodeKeyQ)
+DEF_KEY(GCKeyCodeKeyR)
+DEF_KEY(GCKeyCodeKeyS)
+DEF_KEY(GCKeyCodeKeyT)
+DEF_KEY(GCKeyCodeKeyU)
+DEF_KEY(GCKeyCodeKeyV)
+DEF_KEY(GCKeyCodeKeyW)
+DEF_KEY(GCKeyCodeKeyX)
+DEF_KEY(GCKeyCodeKeyY)
+DEF_KEY(GCKeyCodeKeyZ)
+DEF_KEY(GCKeyCodeKeypad0)
+DEF_KEY(GCKeyCodeKeypad1)
+DEF_KEY(GCKeyCodeKeypad2)
+DEF_KEY(GCKeyCodeKeypad3)
+DEF_KEY(GCKeyCodeKeypad4)
+DEF_KEY(GCKeyCodeKeypad5)
+DEF_KEY(GCKeyCodeKeypad6)
+DEF_KEY(GCKeyCodeKeypad7)
+DEF_KEY(GCKeyCodeKeypad8)
+DEF_KEY(GCKeyCodeKeypad9)
+DEF_KEY(GCKeyCodeKeypadAsterisk)
+DEF_KEY(GCKeyCodeKeypadEnter)
+DEF_KEY(GCKeyCodeKeypadHyphen)
+DEF_KEY(GCKeyCodeKeypadPeriod)
+DEF_KEY(GCKeyCodeKeypadPlus)
+DEF_KEY(GCKeyCodeKeypadSlash)
+DEF_KEY(GCKeyCodeLeftAlt)
+DEF_KEY(GCKeyCodeLeftArrow)
+DEF_KEY(GCKeyCodeLeftControl)
+DEF_KEY(GCKeyCodeLeftGUI)
+DEF_KEY(GCKeyCodeLeftShift)
+DEF_KEY(GCKeyCodeNine)
+DEF_KEY(GCKeyCodeOne)
+DEF_KEY(GCKeyCodeOpenBracket)
+DEF_KEY(GCKeyCodePageDown)
+DEF_KEY(GCKeyCodePageUp)
+DEF_KEY(GCKeyCodePause)
+DEF_KEY(GCKeyCodePeriod)
+DEF_KEY(GCKeyCodeQuote)
+DEF_KEY(GCKeyCodeReturnOrEnter)
+DEF_KEY(GCKeyCodeRightAlt)
+DEF_KEY(GCKeyCodeRightArrow)
+DEF_KEY(GCKeyCodeRightControl)
+DEF_KEY(GCKeyCodeRightGUI)
+DEF_KEY(GCKeyCodeRightShift)
+DEF_KEY(GCKeyCodeScrollLock)
+DEF_KEY(GCKeyCodeSemicolon)
+DEF_KEY(GCKeyCodeSeven)
+DEF_KEY(GCKeyCodeSix)
+DEF_KEY(GCKeyCodeSlash)
+DEF_KEY(GCKeyCodeSpacebar)
+DEF_KEY(GCKeyCodeTab)
+DEF_KEY(GCKeyCodeThree)
+DEF_KEY(GCKeyCodeTwo)
+DEF_KEY(GCKeyCodeUpArrow)
+DEF_KEY(GCKeyCodeZero)
+
+@interface GCKeyboard : NSObject
++ (nullable GCKeyboard *)coalescedKeyboard;
+@end
+@implementation GCKeyboard
++ (nullable GCKeyboard *)coalescedKeyboard { return nil; }
+@end
+
+@interface GCMouse : NSObject
++ (nullable GCMouse *)current;
++ (NSArray<GCMouse *> *)mice;
+@end
+@implementation GCMouse
++ (nullable GCMouse *)current { return nil; }
++ (NSArray<GCMouse *> *)mice { return @[]; }
+@end

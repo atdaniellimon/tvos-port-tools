@@ -43,7 +43,7 @@ Convert decrypted **iOS** (`.ipa` / `.app`), **ARM macOS**, and **ARM Steam macO
       <h3>Interactive TUI &amp; CLI</h3>
       <ul>
         <li><b><code>tui.py</code></b>: Zero-dependency <code>curses</code> TUI for iOS, ARM macOS, and ARM Steam macOS porting + one-click SSH deploy.</li>
-        <li><b><code>ios2tvos.py</code></b>: Scriptable CLI for automated Mach-O patching and shim bundling.</li>
+        <li><b><code>tvospt.py</code></b>: Scriptable CLI for automated Mach-O patching and shim bundling.</li>
         <li><b>Jailbreak &amp; Jailbreakless</b>: Rootful/Rootless persistent saves (<code>/var/mobile/Documents/...</code>) or sideloadable <code>.ipa</code> output.</li>
       </ul>
     </td>
@@ -75,8 +75,8 @@ python3 tui.py
 ### CLI Usage
 ```bash
 # Convert an iOS IPA (Jailbreakless .ipa)
-python3 ios2tvos.py /path/to/App.ipa -o ./out/App.ipa
+python3 tvospt.py /path/to/App.ipa -o ./out/App.ipa
 
 # Convert an ARM Steam macOS game (Jailbreak with persistent saves)
-python3 ios2tvos.py /path/to/Game.app -o ./out/Game.app --steam-compat --steam-save-dir /var/mobile/Documents/GameSaves
+python3 tvospt.py /path/to/Game.app -o ./out/Game.app --steam-compat --steam-save-dir /var/mobile/Documents/GameSaves
 ```

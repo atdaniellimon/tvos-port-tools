@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
-IOS2TVOS = os.path.join(SCRIPT_DIR, "ios2tvos.py")
+IOS2TVOS = os.path.join(SCRIPT_DIR, "tvospt.py")
 
 MODES = [
     ("iOS (.ipa / .app) -> tvOS", "Convert a decrypted iOS IPA/app to tvOS"),

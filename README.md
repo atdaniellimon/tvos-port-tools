@@ -23,6 +23,7 @@ Convert decrypted **iOS** (`.ipa` / `.app`), **ARM macOS**, and **ARM Steam macO
       <sub>1080p native UI scaling, Quick Login, GameController & Keychain shims</sub>
     </td>
     <td align="center" width="50%">
+      <video src="https://github.com/atdaniellimon/tvos-port-tools/raw/main/screenshots/jsab.mp4" controls width="100%"></video><br/>
       <b>Just Shapes &amp; Beats (ARM Steam macOS → tvOS)</b><br/>
       <sub>Native <code>Rewired_OSX</code> IOKit HID multiplayer, Casual Mode, AirPlay audio &amp; persistent saves</sub><br/><br/>
       <b>Minecraft (iOS → tvOS)</b><br/>
